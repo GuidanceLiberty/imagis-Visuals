@@ -66,7 +66,6 @@
 document.addEventListener("DOMContentLoaded", function () {
 
   const gallery = document.getElementById("photographyGallery");
-
   const cloudName = "on7se2mo";
 
   // CREATE A PHOTOGRAPHY VIDEO CARD
@@ -133,7 +132,24 @@ document.addEventListener("DOMContentLoaded", function () {
     gallery.appendChild(article);
   }
 
-  // ORIGINAL GALLERY ORDER
+  // ==========================================
+  // NEW PHOTOGRAPHY COLLECTION - SHOW FIRST
+  // ==========================================
+
+  // NEW VIDEOS 05–07
+  addVideo(5);
+  addVideo(6);
+  addVideo(7);
+
+  // NEW PHOTOGRAPHY IMAGES 38–353
+  // IMAGES 354–357 REJECTED BY CLOUDINARY - SKIPPED
+  for (let i = 38; i <= 353; i++) {
+    addImage(i);
+  }
+
+  // ==========================================
+  // ORIGINAL PHOTOGRAPHY COLLECTION
+  // ==========================================
 
   // VIDEO 01
   addVideo(1);
@@ -174,17 +190,6 @@ document.addEventListener("DOMContentLoaded", function () {
   // VIDEO 04
   addVideo(4);
 
-  // NEW PHOTOGRAPHY IMAGES 38–353
-  // IMAGES 354–357 WERE REJECTED BY CLOUDINARY AND ARE SKIPPED.
-  for (let i = 38; i <= 353; i++) {
-    addImage(i);
-  }
-
-  // NEW PHOTOGRAPHY VIDEOS
-  addVideo(5);
-  addVideo(6);
-  addVideo(7);
-
 });
 </script>
 
@@ -192,46 +197,3 @@ document.addEventListener("DOMContentLoaded", function () {
 
 </body>
 </html>
-ass="category-media-card">
-  <img src="https://res.cloudinary.com/on7se2mo/image/upload/graphyimg33.jpg" alt="Photography 33" loading="lazy">
-  <div class="category-media-caption"><h3>Photography 33</h3></div>
-</article>
-
-<!-- IMAGE 34 -->
-<article class="category-media-card">
-  <img src="https://res.cloudinary.com/on7se2mo/image/upload/graphyimg34.jpg" alt="Photography 34" loading="lazy">
-  <div class="category-media-caption"><h3>Photography 34</h3></div>
-</article>
-
-<!-- IMAGE 35 -->
-<article class="category-media-card">
-  <img src="https://res.cloudinary.com/on7se2mo/image/upload/graphyimg35.jpg" alt="Photography 35" loading="lazy">
-  <div class="category-media-caption"><h3>Photography 35</h3></div>
-</article>
-
-<!-- IMAGE 36 -->
-<article class="category-media-card">
-  <img src="https://res.cloudinary.com/on7se2mo/image/upload/graphyimg36.jpg" alt="Photography 36" loading="lazy">
-  <div class="category-media-caption"><h3>Photography 36</h3></div>
-</article>
-
-<!-- IMAGE 37 -->
-<article class="category-media-card">
-  <img src="https://res.cloudinary.com/on7se2mo/image/upload/graphyimg37.jpg" alt="Photography 37" loading="lazy">
-  <div class="category-media-caption"><h3>Photography 37</h3></div>
-</article>
-
-<!-- VIDEO 04 -->
-<article class="category-media-card">
-  <iframe
-    src="https://player.cloudinary.com/embed/?cloud_name=on7se2mo&public_id=graphyvid4"
-    allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
-    allowfullscreen
-    loading="lazy"
-    title="Photography Video 04">
-  </iframe>
-  <div class="category-media-caption">
-    <h3>Photography Video 04</h3>
-  </div>
-</article>
-</section> <!-- CONTACT CTA --> <section class="category-cta"> <h2>Let's Capture Your Story</h2> <p> Have a photography project? Let's create something unforgettable. </p> <a href="contact.html" class="category-contact-btn"> Work With Me <i class="ri-arrow-right-line"></i> </a> </section> </main> <script src="script.js"></script> </body> </html> 
